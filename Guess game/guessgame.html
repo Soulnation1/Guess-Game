@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Guess Game</title>
+  </head>
+  <body
+    class="bg-teal-900 min-h-screen md:w-[100%] flex flex-col items-center justify-center"
+  >
+    <div
+      id="mainDiv"
+      class="flex flex-col p-10 rounded-md bg-white w-[90%] lg:my-auto md:w-[60%] mx-auto"
+    >
+      <div id="contDiv" class="flex flex-col mb-[40px]">
+        <h1 id="header"
+          class="font-bold mx-auto   text-3xl  text-black justify-center items-center p-3"
+        >
+          Guess Game ?
+        </h1>
+      </div>
+
+      <div id="mainBtnDiv" class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3  ">
+      
+          <button
+            id=""
+            class="guessBtn bg-teal-900   font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="1"
+          >
+            1
+          </button>
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="2"
+          >
+            2
+          </button>
+
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="3"
+          >
+            3
+          </button>
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="4"
+          >
+            4
+          </button>
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="5"
+          >
+            5
+          </button>
+       
+       
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="6"
+          >
+            6
+          </button>
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="7"
+          >
+            7
+          </button>
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="8"
+          >
+            8
+          </button>
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-2xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="9"
+          >
+            9
+          </button>
+          <button
+            id=""
+            class="guessBtn bg-teal-900  font-bold text-xl hover:bg-blue-500 transition p-8 rounded-full"
+            value="10"
+          >
+            10
+          </button>
+        
+      </div>
+     <div id="resultScreen" class="m-10 mx-auto grid "> 
+        <p class="text-2xl font-bold">
+          The Guess Outcome :  
+        </p>
+        <span
+            id="guessOutcome"
+            class="bg-teal-900 px-2 py-4 text-3xl text-white rounded-xl mx-[90px] text-center mt-2"
+          ></span>
+      </div>
+      <div id="Result" class="flex justify-around">
+        <p id="gameStatus" class="text-green-500 font-bold text-2xl"></p>
+      </div> 
+    </div>
+
+    <script src="/guessgame.js"></script>
+  </body>
+</html>
